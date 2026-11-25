@@ -5,13 +5,16 @@
     "summary": """
         Avoid duplicated product codes in purchase order line descriptions
     """,
-    "author": "Solvos," "Odoo Community Association (OCA)",
+    "author": "Solvos",
     "license": "LGPL-3",
-    "version": "17.0.1.0.0",
+    "version": "19.0.1.0.0",
     "category": "Purchase",
     "website": "https://github.com/solvosci/slv-purchase",
     "depends": [
         "purchase",
+    ],
+    "data": [
+        "views/purchase_order_views.xml",
     ],
     "installable": True,
 }
