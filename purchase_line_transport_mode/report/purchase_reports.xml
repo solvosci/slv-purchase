@@ -22,5 +22,13 @@
                 <strong t-field="order_line.transport_mode"/>
             </td>
         </xpath>
+        <xpath expr="//th[@name='th_expected_date']" position="before">
+            <th name="th_manufacturing_date" class="text-center"><strong>Manufacturing End Date</strong></th>
+        </xpath>
+        <xpath expr="//span[@t-field='order_line.date_planned']/.." position="before">
+            <td name="td_manufacturing_date" class="text-center">
+                <span t-field="order_line.manufacturing_date"/>
+            </td>
+        </xpath>
     </template>
 </odoo>

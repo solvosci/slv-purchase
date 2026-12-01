@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-25 12:22+0000\n"
+"POT-Creation-Date: 2026-12-01 11:29+0000\n"
 "PO-Revision-Date: 2026-11-25 12:22+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -15,6 +15,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
+
+#. module: purchase_line_transport_mode
+#: model_terms:ir.ui.view,arch_db:purchase_line_transport_mode.report_purchasequotation_document_transport_mode
+msgid "<strong>Manufacturing End Date</strong>"
+msgstr "<strong>Fin fabricación</strong>"
 
 #. module: purchase_line_transport_mode
 #: model_terms:ir.ui.view,arch_db:purchase_line_transport_mode.report_purchaseorder_document_transport_mode
@@ -29,14 +34,37 @@ msgid "AIR"
 msgstr "AIRE"
 
 #. module: purchase_line_transport_mode
+#: model:ir.model.fields,help:purchase_line_transport_mode.field_purchase_order_line__manufacturing_date
+msgid "Date the vendor is expected to finish manufacturing this line."
+msgstr ""
+"Fecha en la que se espera que el proveedor termine de fabricar esta línea."
+
+#. module: purchase_line_transport_mode
+#: model:ir.model.fields,help:purchase_line_transport_mode.field_product_supplierinfo__manufacturing_delay
+msgid "Days the vendor needs to manufacture the product."
+msgstr "Días que necesita el proveedor para fabricar el producto."
+
+#. module: purchase_line_transport_mode
+#: model:ir.model.fields,field_description:purchase_line_transport_mode.field_product_supplierinfo__display_name
 #: model:ir.model.fields,field_description:purchase_line_transport_mode.field_purchase_order_line__display_name
 msgid "Display Name"
 msgstr "Nombre para mostrar"
 
 #. module: purchase_line_transport_mode
+#: model:ir.model.fields,field_description:purchase_line_transport_mode.field_product_supplierinfo__id
 #: model:ir.model.fields,field_description:purchase_line_transport_mode.field_purchase_order_line__id
 msgid "ID"
 msgstr "ID"
+
+#. module: purchase_line_transport_mode
+#: model:ir.model.fields,field_description:purchase_line_transport_mode.field_purchase_order_line__manufacturing_date
+msgid "Manufacturing End Date"
+msgstr "Fin fabricación"
+
+#. module: purchase_line_transport_mode
+#: model:ir.model.fields,field_description:purchase_line_transport_mode.field_product_supplierinfo__manufacturing_delay
+msgid "Manufacturing Lead Time"
+msgstr "Plazo de fabricación"
 
 #. module: purchase_line_transport_mode
 #: model:ir.model.fields,help:purchase_line_transport_mode.field_purchase_order_line__transport_mode
@@ -55,7 +83,17 @@ msgid "SEA"
 msgstr "MAR"
 
 #. module: purchase_line_transport_mode
+#: model:ir.model,name:purchase_line_transport_mode.model_product_supplierinfo
+msgid "Supplier Pricelist"
+msgstr "Tarifa de proveedor"
+
+#. module: purchase_line_transport_mode
 #: model:ir.model.fields,field_description:purchase_line_transport_mode.field_purchase_order_line__transport_mode
 #: model_terms:ir.ui.view,arch_db:purchase_line_transport_mode.purchase_order_line_search_transport_mode
 msgid "Transport Mode"
 msgstr "Medio de transporte"
+
+#. module: purchase_line_transport_mode
+#: model_terms:ir.ui.view,arch_db:purchase_line_transport_mode.product_supplierinfo_form_view_manufacturing_delay
+msgid "days"
+msgstr "días"

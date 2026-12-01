@@ -9,8 +9,13 @@
                 <field name="transport_mode" optional="show"
                     readonly="state in ('cancel',) or is_downpayment"/>
             </xpath>
+            <xpath expr="//field[@name='order_line']/list/field[@name='date_planned']" position="before">
+                <field name="manufacturing_date" optional="show"
+                    readonly="state in ('cancel',) or is_downpayment"/>
+            </xpath>
             <xpath expr="//field[@name='order_line']/form//field[@name='date_planned']" position="before">
                 <field name="transport_mode"/>
+                <field name="manufacturing_date"/>
             </xpath>
         </field>
     </record>
