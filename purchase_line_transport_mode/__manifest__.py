@@ -2,7 +2,8 @@
 # License LGPL-3.0 (https://www.gnu.org/licenses/lgpl-3.0.html)
 {
     "name": "Purchase Line Transport Mode",
-    "summary": "Indicate SEA / AIR for each purchase order line and display it on the PDF",
+    "summary": "Indicate SEA / AIR and the manufacturing end date for each "
+    "purchase order line",
     "version": "19.0.1.0.0",
     "category": "Purchase",
     "author": "Solvos",
@@ -10,6 +11,7 @@
     "license": "LGPL-3",
     "depends": ["purchase"],
     "data": [
+        "views/product_supplierinfo_views.xml",
         "views/purchase_order_views.xml",
         "report/purchase_reports.xml",
     ],
