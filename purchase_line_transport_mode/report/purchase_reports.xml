@@ -7,7 +7,7 @@
         </xpath>
         <xpath expr="//td[@id='product']" position="after">
             <td name="td_transport_mode" class="text-center">
-                <strong t-field="line.transport_mode"/>
+                <strong t-field="line.transport_mode_id"/>
             </td>
         </xpath>
     </template>
@@ -19,7 +19,7 @@
         </xpath>
         <xpath expr="//td[@id='product']" position="after">
             <td name="td_transport_mode" class="text-center">
-                <strong t-field="order_line.transport_mode"/>
+                <strong t-field="order_line.transport_mode_id"/>
             </td>
         </xpath>
         <xpath expr="//th[@name='th_expected_date']" position="before">

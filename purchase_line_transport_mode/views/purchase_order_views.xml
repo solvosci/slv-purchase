@@ -6,15 +6,17 @@
         <field name="inherit_id" ref="purchase.purchase_order_form"/>
         <field name="arch" type="xml">
             <xpath expr="//field[@name='order_line']/list/field[@name='product_qty']" position="before">
-                <field name="transport_mode" optional="show"
-                    readonly="state in ('cancel',) or is_downpayment"/>
+                <field name="transport_mode_id" optional="show"
+                    readonly="state in ('cancel',) or is_downpayment"
+                    widget="selection" options="{'no_create': True}"/>
             </xpath>
             <xpath expr="//field[@name='order_line']/list/field[@name='date_planned']" position="before">
                 <field name="manufacturing_date" optional="show"
                     readonly="state in ('cancel',) or is_downpayment"/>
             </xpath>
             <xpath expr="//field[@name='order_line']/form//field[@name='date_planned']" position="before">
-                <field name="transport_mode"/>
+                <field name="transport_mode_id" widget="selection"
+                    options="{'no_create': True}"/>
                 <field name="manufacturing_date"/>
             </xpath>
         </field>
@@ -26,10 +28,9 @@
         <field name="inherit_id" ref="purchase.purchase_order_line_search"/>
         <field name="arch" type="xml">
             <xpath expr="//search" position="inside">
-                <filter name="transport_sea" string="SEA" domain="[('transport_mode', '=', 'sea')]"/>
-                <filter name="transport_air" string="AIR" domain="[('transport_mode', '=', 'air')]"/>
+                <field name="transport_mode_id"/>
                 <filter name="groupby_transport_mode" string="Transport Mode"
-                        context="{'group_by': 'transport_mode'}"/>
+                        context="{'group_by': 'transport_mode_id'}"/>
             </xpath>
         </field>
     </record>

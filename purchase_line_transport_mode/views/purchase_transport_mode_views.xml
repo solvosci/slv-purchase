@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="purchase_transport_mode_view_list" model="ir.ui.view">
+        <field name="name">purchase.transport.mode.list</field>
+        <field name="model">purchase.transport.mode</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="name"/>
+                <field name="delay"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="purchase_transport_mode_action" model="ir.actions.act_window">
+        <field name="name">Transport Modes</field>
+        <field name="res_model">purchase.transport.mode</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <menuitem id="purchase_transport_mode_menu"
+        action="purchase_transport_mode_action"
+        parent="purchase.menu_purchase_config"
+        sequence="50"/>
+</odoo>

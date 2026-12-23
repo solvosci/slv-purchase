@@ -21,7 +21,7 @@ class ProductSupplierinfo(models.Model):
                     "message": self.env._(
                         "The Manufacturing Lead Time is longer than the Lead "
                         "Time: the suggested Manufacturing End Date will be "
-                        "later than the Expected Arrival."
+                        "later than the expected shipping date."
                     ),
                 }
             }
